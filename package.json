@@ -64,7 +64,7 @@
       ],
       "category": "Audio",
       "maintainer": "AudioForge Team <support@audioforge.pro>",
-      "icon": "public/icon.png"
+      "icon": "build-resources/icons"
     }
   },
   "dependencies": {

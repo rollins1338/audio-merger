@@ -1,0 +1,15 @@
+# This profile allows everything and only exists to give the
+# application a name instead of having the label "unconfined".
+# It grants user-namespace creation so Electron's Chromium sandbox can
+# start on Ubuntu 24.04+ where unprivileged userns creation is restricted.
+
+abi <abi/5.0>,
+include <tunables/global>
+
+profile audioforge-pro "/opt/AudioForge Pro/audioforge-pro" flags=(unconfined) {
+  userns,
+  @{exec_path} mr,
+
+  # Site-specific additions and overrides. See local/README for details.
+  include if exists <local/audioforge-pro>
+}
